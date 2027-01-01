@@ -1,7 +1,6 @@
 import random
 from pathlib import Path
 import pandas as pd
-import matplotlib as plt
 import streamlit as st
 import plotly.graph_objects as go
 
